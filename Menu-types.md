@@ -1,4 +1,4 @@
-A menu is a list of options the user can interact with. These are the types of menus you can choose from:
+A menu is a list of options the user can interact with. There are two types of menus you can choose from:
 + [ ] Index-based menus
 + [ ] Command-based menus
 
