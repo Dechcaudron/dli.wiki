@@ -11,7 +11,7 @@ Hello user! Please choose among the following options:
 ...
 ```
 
-You want to be able to set that message, and perhaps you want to only show it when the user first enters the menu, and not every time he completes an option. Check out the `setWelcome` methods for the menu types.
+You want to be able to set that message, and perhaps you want to only show it when the user first enters the menu, and not every time he completes an option. Check out the `welcomeMsg` and `welcomeMsgDisplayScenario` properties to those ends
 
 ## Formatting options
 Let's have a look at different ways you might want to display your options in an Index-based menu:
