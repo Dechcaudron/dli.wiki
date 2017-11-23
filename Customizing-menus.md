@@ -1,6 +1,6 @@
 It may be boring (or not, depends on who you ask) if everyone's menus looked identical. You get to customize many things about them:
 + [X] Welcome message
-+ [ ] Formatting options
++ [X] Formatting options
 
 ## Welcome message
 When you show your menu to a user, it is common to find something like:
@@ -20,7 +20,7 @@ Let's have a look at different ways you might want to display your options in an
 1 Option
 1 - Option
 [1] Option
-Option - 1 // Please don't. But you could. But nobody wants you to.
+Option - 1 // You could, but please don't.
 ```
 You can choose to have your menu items printed however you like. The `itemPrintFormat` property of the `Menu` class allows you to set a string that defines how to print your items. Let's say we have an instance of the `Menu` class called `myMenu`:
 
