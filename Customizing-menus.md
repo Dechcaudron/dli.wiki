@@ -1,5 +1,5 @@
 It may be boring (or not, depends on who you ask) if everyone's menus looked identical. You get to customize many things about them:
-+ [ ] Welcome message
++ [X] Welcome message
 + [ ] Formatting options
 
 ## Welcome message
