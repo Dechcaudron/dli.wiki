@@ -1,6 +1,7 @@
 It may be boring (or not, depends on who you ask) if everyone's menus looked identical. You get to customize many things about them:
 + [X] Welcome message
 + [X] Formatting options
++ [X] Prompt string
 
 **Important note:** all menu customization must be run while the menu is stopped. Attempting to set any menu customization property while the menu is being run should result in an exception being thrown.
 
