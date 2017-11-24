@@ -2,6 +2,8 @@ It may be boring (or not, depends on who you ask) if everyone's menus looked ide
 + [X] Welcome message
 + [X] Formatting options
 
+**Important note:** all menu customization must be run while the menu is stopped. Attempting to set any menu customization property while the menu is being run should result in an exception being thrown.
+
 ## Welcome message
 When you show your menu to a user, it is common to find something like:
 ```
@@ -11,7 +13,7 @@ Hello user! Please choose among the following options:
 ...
 ```
 
-You want to be able to set that message, and perhaps you want to only show it when the user first enters the menu, and not every time he completes an option. Check out the `welcomeMsg` and `welcomeMsgDisplayScenario` properties to those ends
+You want to be able to set that message, and perhaps you want to only show it when the user first enters the menu, and not every time he completes an option. Check out the `welcomeMsg` and `welcomeMsgDisplayScenario` properties to those ends.
 
 ## Formatting options
 Let's have a look at different ways you might want to display your options in an Index-based menu:
@@ -28,3 +30,6 @@ You can choose to have your menu items printed however you like. The `itemPrintF
 myMenu.itemPrintFormat = "[" ~ myMenu.printItemIdKeyword ~ "] " ~ myMenu.printItemTextKeyword; // Yield an output like "[1] Option"
 myMenu.itemPrintFormat = myMenu.printItemIdKeyword ~ "- " ~ myMenu.printItemTextKeyword; // Yield an output like "1 - Option"
 ```
+
+## Prompt string
+After you've displayed all available options, you will expect the user to choose one of them. Usually, the user takes notice of your expectation from him via a prompt string, which may look like `Please, choose one of the available options: ` or a simple `> `. The `promptMsg` property of the `Menu` class is how you can define such string.
