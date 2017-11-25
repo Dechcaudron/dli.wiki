@@ -3,6 +3,7 @@ It may be boring (or not, depends on who you ask) if everyone's menus looked ide
 + [Formatting options](#formatting-options)
 + [Prompt string](#prompt-string)
 + [Error message on item selection](#error-message-on-item-selection)
++ [Menu exit message](#menu-exit-message)
 
 **Important note:** all menu customization must be run while the menu is stopped. Attempting to set any menu customization property while the menu is being run should result in an exception being thrown.
 
