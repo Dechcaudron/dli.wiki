@@ -38,3 +38,6 @@ After you've displayed all available options, you will expect the user to choose
 
 ## Error message on item selection
 In the event that the user input cannot be mapped to an enabled `IMenuItem` in the menu (for example, you ask the user for a number from 1 to 4 and he _dares_ to input a 5, or an 'e' character), you probably want to gently inform your user something is wrong with his selection. The `onInvalidItemSelectedMsg` property takes care of this.
+
+## Menu exit message
+Maybe you want to say goodbye to your user when he decides to exit the menu. Maybe you don't. The `onMenuExitMsg` defines what is written to screen just before the menu finishes execution.
