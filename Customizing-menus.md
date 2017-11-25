@@ -1,7 +1,8 @@
 It may be boring (or not, depends on who you ask) if everyone's menus looked identical. You get to customize many things about them:
-+ [X] Welcome message
-+ [X] Formatting options
-+ [X] Prompt string
++ [Welcome message](#welcome-message)
++ [Formatting options](#formatting-options)
++ [Prompt string](#prompt-string)
++ [Error message on item selection](#error-message-on-item-selection)
 
 **Important note:** all menu customization must be run while the menu is stopped. Attempting to set any menu customization property while the menu is being run should result in an exception being thrown.
 
@@ -34,3 +35,6 @@ myMenu.itemPrintFormat = myMenu.printItemIdKeyword ~ "- " ~ myMenu.printItemText
 
 ## Prompt string
 After you've displayed all available options, you will expect the user to choose one of them. Usually, the user takes notice of your expectation from him via a prompt string, which may look like `Please, choose one of the available options: ` or a simple `> `. The `promptMsg` property of the `Menu` class is how you can define such string.
+
+## Error message on item selection
+In the event that the user input cannot be mapped to an enabled `IMenuItem` in the menu (for example, you ask the user for a number from 1 to 4 and he _dares_ to input a 5, or an 'e' character), you probably want to gently inform your user something is wrong with his selection. The `onInvalidItemSelectedMsg` property takes care of this.
