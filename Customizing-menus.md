@@ -5,8 +5,6 @@ It may be boring (or not, depends on who you ask) if everyone's menus looked ide
 + [Error message on item selection](#error-message-on-item-selection)
 + [Menu exit message](#menu-exit-message)
 
-**Important note:** all menu customization must be run while the menu is stopped. Attempting to set any menu customization property while the menu is being run should result in an exception being thrown.
-
 ## Welcome message
 When you show your menu to a user, it is common to find something like:
 ```
@@ -30,8 +28,8 @@ Option - 1 // You could, but please don't.
 You can choose to have your menu items printed however you like. The `itemPrintFormat` property allows you to set a string that defines how to print your items. Let's say we have an instance of the `Menu` class called `myMenu`:
 
 ```d
-myMenu.itemPrintFormat = "[" ~ myMenu.printItemIdKeyword ~ "] " ~ myMenu.printItemTextKeyword; // Yield an output like "[1] Option"
-myMenu.itemPrintFormat = myMenu.printItemIdKeyword ~ "- " ~ myMenu.printItemTextKeyword; // Yield an output like "1 - Option"
+myMenu.itemPrintFormat = "[%item_key%] => %item_text%"; // Yield an output like "[1] Option"
+myMenu.itemPrintFormat = "%item_key% - %item_text%"; // Yield an output like "1 - Option"
 ```
 
 ## Prompt string
